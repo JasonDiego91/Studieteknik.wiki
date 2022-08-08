@@ -1,0 +1,1 @@
+![Lesson 7](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_7_.png)
