@@ -1,2 +1,2 @@
 # Studieteknik
-###  Målpind : Se målpind
+###  Målpind:[se målpind](https://github.com/JasonDiego91/Studieteknik/wiki/m%C3%A5lpind)
