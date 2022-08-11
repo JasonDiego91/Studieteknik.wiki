@@ -10,6 +10,6 @@ metode, rapportskrivning og formidling
 • Rapportskrivning  
 3.Eleven opnår kompetencer til at håndtere de metodiske krav der stilles på en
 erhvervsuddannelse, og omsætte disse til korte foredrag, essays og/eller
-artikler
+artikler  
 • Formidling udarbejdelse af præsentation indhold/materiale af bogen i
 gruppearbejde og præsentation for klassen.
