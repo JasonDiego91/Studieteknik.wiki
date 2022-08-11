@@ -7,7 +7,7 @@
 * [Images](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_5_.png)
 * [Blockquotes](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_5_.png)
 * [Lists](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_6_.png)
-* [Paragraphs](https://github.com/JasonDiego91/Studieteknik/wiki/Paragraphs)
+* [Paragraphs](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_7_.png)
 * [Burndown chart](https://github.com/users/JasonDiego91/projects/1/views/1)
 * [Design](https://github.com/JasonDiego91/Studieteknik/wiki/Design)
 * [Softwareudviklingsmodel](https://github.com/JasonDiego91/Studieteknik/wiki/Softwareudviklingsmodel)
