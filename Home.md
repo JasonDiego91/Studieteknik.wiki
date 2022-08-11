@@ -9,3 +9,4 @@
 * [Lists](https://github.com/JasonDiego91/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/JasonDiego91/Studieteknik/wiki/Paragraphs)
 * [Burndown chart](https://github.com/users/JasonDiego91/projects/1/views/1)
+* [Design](https://github.com/JasonDiego91/Studieteknik/wiki/Design)
