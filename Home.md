@@ -11,3 +11,4 @@
 * [Burndown chart](https://github.com/users/JasonDiego91/projects/1/views/1)
 * [Design](https://github.com/JasonDiego91/Studieteknik/wiki/Design)
 * [Softwareudviklingsmodel](https://github.com/JasonDiego91/Studieteknik/wiki/Softwareudviklingsmodel)
+* [10 steps som Thomas Frank - notater](https://github.com/JasonDiego91/Studieteknik/blob/main/notater.txt)
