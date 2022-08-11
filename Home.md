@@ -4,7 +4,7 @@
 * [Italics and Bold](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_1_.png)
 * [Headers](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_2_.png)
 * [Links](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_3_.png)
-* [Images](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_4_.png)
+* [Images](https://github.com/JasonDiego91/Studieteknik/blob/main/www.markdowntutorial.com_lesson_5_.png)
 * [Blockquotes](https://github.com/JasonDiego91/Studieteknik/wiki/Blockquotes)
 * [Lists](https://github.com/JasonDiego91/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/JasonDiego91/Studieteknik/wiki/Paragraphs)
